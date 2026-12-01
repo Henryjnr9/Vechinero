@@ -5,7 +5,7 @@ export default function HouseNoteSection() {
         <div className="mx-auto flex max-w-[1065px] flex-col items-center gap-4 text-center">
           <p className="eyebrow-label">— A Note from the House</p>
 
-          <blockquote className="font-sans text-2xl leading-snug font-medium italic text-ink sm:text-4xl lg:text-[56px] lg:leading-[75px]">
+          <blockquote className="font-serif text-2xl leading-snug font-medium italic text-ink sm:text-4xl lg:text-[56px] lg:leading-[75px]">
             “We Customize for the quiet confidence of the African modern — the
             man and woman who let the cloth speak before they do.”
           </blockquote>
