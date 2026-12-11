@@ -1,17 +1,46 @@
 /* ==========================================================================
-   1. FONTS & TAILWIND
+   1. FONTS & TAILWIND (Imports must stay at the very top)
    ========================================================================== */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
-
 @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap");
 @import "tailwindcss";
 
 /* ==========================================================================
-   2. TAILWIND THEME MAPPING (Linked directly to Figma tokens)
+   2. HELVETICA NOW DISPLAY (@font-face definitions from public/fonts/)
+   ========================================================================== */
+@font-face {
+  font-family: "Helvetica Now Display";
+  src: url("/fonts/HelveticaNowDisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Now Display";
+  src: url("/fonts/HelveticaNowDisplay-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Now Display";
+  src: url("/fonts/HelveticaNowDisplay-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ==========================================================================
+   3. TAILWIND THEME MAPPING (Linked directly to Figma tokens)
    ========================================================================== */
 @theme {
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-main:
+    "Helvetica Now Display", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans:
+    "Helvetica Now Display", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-serif: "Playfair Display", Georgia, serif;
 
   /* Brand & Accent */
@@ -43,9 +72,13 @@
 }
 
 /* ==========================================================================
-   3. VECHINERO DESIGN TOKENS (:root)
+   4. VECHINERO DESIGN TOKENS (:root)
    ========================================================================== */
 :root {
+  /* --- Primary Font Variable (Powers body & components) --- */
+  --font-main:
+    "Helvetica Now Display", -apple-system, BlinkMacSystemFont, sans-serif;
+
   /* --- Typography Scale --- */
   --font-size-hero: clamp(2.75rem, 8.5vw, 8rem);
   --font-size-h1: clamp(2rem, 4vw, 3.5rem);
@@ -55,7 +88,7 @@
   --font-size-btn: 24px;
 
   /* --- Spacing & Layout (Matched to 1440px Figma Frame) --- */
-  --desktop-padding: 24px;
+  --desktop-padding: 40px;
   --tablet-padding: 24px;
   --mobile-padding: 16px;
 
@@ -108,7 +141,7 @@
 }
 
 /* ==========================================================================
-   4. BASE STYLES
+   5. BASE STYLES
    ========================================================================== */
 @layer base {
   html {
@@ -152,7 +185,7 @@
 }
 
 /* ==========================================================================
-   5. REUSABLE LAYOUT & COMPONENT HELPERS
+   6. REUSABLE LAYOUT & COMPONENT HELPERS
    ========================================================================== */
 .page-container {
   max-width: var(--max-content-width);
@@ -173,7 +206,7 @@
 }
 
 /* ==========================================================================
-   6. ANIMATIONS
+   7. ANIMATIONS
    ========================================================================== */
 @keyframes pageEnter {
   from {
@@ -210,11 +243,11 @@
 }
 
 /* ==========================================================================
-   7. OVERALL DESKTOP SCALING (80% visual scale at 100% browser zoom)
+   8. OVERALL DESKTOP SCALING (80% visual scale at 100% browser zoom)
    ========================================================================== */
 @media (min-width: 1024px) {
   html {
-    zoom: 0.85;
+    zoom: 0.9;
   }
 
   .min-h-screen {

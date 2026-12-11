@@ -14,7 +14,7 @@ const lookbookEntries = [
     location: "Ikoyi, Lagos",
     caption:
       "Heavyweight brushed cotton layered over relaxed earth-toned tailoring, photographed at golden hour.",
-    image: "/images/hero-left.jpg",
+    image: "/lookbook/_ (75) copy.jpeg",
     layout: "wide",
     pieces: [
       { id: 1, name: "Bone Oversized Shirt", price: "₦68,000" },
@@ -29,7 +29,7 @@ const lookbookEntries = [
     location: "Victoria Island, Lagos",
     caption:
       "Sculpted wool-blend outerwear paired with crisp wide-leg trousers for humid evening transitions.",
-    image: "/images/hero-right.jpg",
+    image: "/lookbook/_ (76) copy.jpeg",
     layout: "portrait",
     pieces: [
       { id: 5, name: "Harmattan Overshirt", price: "₦120,000" },
@@ -44,7 +44,7 @@ const lookbookEntries = [
     location: "Old Lagos",
     caption:
       "Dry-touch linen and structured shirting built for movement without losing architectural line.",
-    image: "/images/harmattan-edit.jpg",
+    image: "/lookbook/_ (77).jpeg",
     layout: "portrait",
     pieces: [
       { id: 2, name: "Lagos Relaxed Linen Shirt", price: "₦68,000" },
@@ -59,7 +59,7 @@ const lookbookEntries = [
     location: "Lekki Phase 1, Lagos",
     caption:
       "High-waisted pleats and tonal layering designed to let texture speak before ornament.",
-    image: "/images/silhouette-1.jpg",
+    image: "/lookbook/_ (76).jpeg",
     layout: "portrait",
     pieces: [
       { id: 3, name: "Tailored Earth Pants", price: "₦85,000" },
@@ -74,7 +74,7 @@ const lookbookEntries = [
     location: "Yaba, Lagos",
     caption:
       "Boxy loopback cotton hoodies paired against structured tailored wool coats.",
-    image: "/images/silhouette-2.jpg",
+    image: "/lookbook/_ (75).jpeg",
     layout: "portrait",
     pieces: [
       { id: 7, name: "Ink Heavyweight Hoodie", price: "₦75,000" },
